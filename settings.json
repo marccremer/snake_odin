@@ -1,0 +1,7 @@
+{
+    "ols.trace.server": "verbose",
+    "terminal.integrated.env.linux": {
+        "ODIN_ROOT": "/home/marc/gitrepos/Odin"
+    },
+    "ols.server.path": "/home/marc/gitrepos/ols/ols",
+}
